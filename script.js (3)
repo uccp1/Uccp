@@ -1,0 +1,12 @@
+function goPubg() {
+  window.location.href = "pubg.html";/https://uccp1.github.io/Uccp/pubg.html
+}
+
+function goCod() {
+  window.location.href = "cod.html";/https://uccp1.github.io/Uccp/cod.html
+}
+
+function goConfirmation() {
+  window.location.href = "confirmation.html";/https://uccp1.github.io/Uccp/confirmation.html
+}
+
